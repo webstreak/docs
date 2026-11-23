@@ -58,6 +58,14 @@
 ```
 - pin rack gem to < 3. unicorn is not currently compatible with newer rack versions (> 3)
 
+#### Rails 8.0 update (7.2 to 8.0)
+- enums must be declared with positional arguments, keyword arguments no longer allowed
+```
+  INVALID: enum import_status: [:ftp_import_needed, :importing, :completed, :sending, :s3_import_needed]
+
+  VALID: enum :import_status, [:ftp_import_needed, :importing, :completed, :sending, :s3_import_needed]
+```
+
 ### Ruby version updates
 
 #### Ruby 3.0.6 Notes:
